@@ -9,8 +9,8 @@ public class Literals {
 		double doubl =5.5D;
 		boolean a = true;
 		System.out.println(age);
-		String str = "Rushi";
-		System.out.println(str);
+		String string = "Rushi";
+		System.out.println(string);
 	}
 
 }
